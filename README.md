@@ -50,7 +50,7 @@ Each module includes:
 
 ```bash
 # Clone the repository
-git clone https://github.com/CoderCo-Learning/terraform-starter-kit.git
+git clone https://github.com/codercohq/terraform-starter-kit.git
 cd terraform-starter-kit
 
 # Navigate to an example
@@ -98,7 +98,7 @@ We welcome contributions from the wider community, whether that’s improving ex
 
 ### Before You Start
 
-- Refer to [Contributing to Terraform Starter Kits](https://github.com/CoderCo-Learning/terraform-starter-kit/blob/dev/contribute/README.md)
+- Refer to [Contributing to Terraform Starter Kits](https://github.com/codercohq/terraform-starter-kit/blob/dev/contribute/README.md)
 - Follow branching, naming, and pull request rules
 - Start with documentation, examples, or small improvements if you are new
 
@@ -107,7 +107,7 @@ We welcome contributions from the wider community, whether that’s improving ex
 All contributions must align with:
 
 - [Terraform Standards](contribute/terraform-standards.md) - Coding and design principles
-- [Pull Requests](https://github.com/CoderCo-Learning/terraform-starter-kit/pulls) - Pull request expectations and checks
+- [Pull Requests](https://github.com/codercohq/terraform-starter-kit/pulls) - Pull request expectations and checks
 
 ---
 

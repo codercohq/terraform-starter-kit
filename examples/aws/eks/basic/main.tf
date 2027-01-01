@@ -15,7 +15,7 @@ provider "aws" {
 
 module "eks" {
   source = "../../../../modules/aws/eks"
-  # source = "git::https://github.com/CoderCo-Learning/terraform-starter-kit//modules/aws/eks"
+  # source = "git::https://github.com/codercohq/terraform-starter-kit//modules/aws/eks"
 
   # Required variables
   name                  = "my-eks-cluster"
