@@ -11,7 +11,7 @@ terraform {
 
 module "ec2" {
   source = "../../../../modules/aws/ec2"
-  # source = "git::https://github.com/CoderCo-Learning/terraform-starter-kit//modules/aws/ec2"
+  # source = "git::https://github.com/codercohq/terraform-starter-kit//modules/aws/ec2"
 
   instance_name      = var.instance_name
   ami_id             = var.ami_id
